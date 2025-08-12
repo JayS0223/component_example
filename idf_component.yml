@@ -1,0 +1,25 @@
+version: "1.0.0"
+description: "Brief description of your component"
+url: "https://github.com/yourusername/your-component-repo"  # Component homepage
+license: "MIT"  # SPDX license identifier
+
+# Optional: Add dependencies if needed
+dependencies:
+  idf:
+    version: ">=4.4.0"
+  # Add other component dependencies here
+  # example/other_component:
+  #   version: "^1.0.0"
+
+# Optional: Specify which files to include/exclude
+files:
+  exclude:
+    - "*.py"
+    - "test/**/*"
+    - "docs/**/*"
+  # include:
+  #   - "**/.DS_Store"  # Include files excluded by default
+  
+# Optional: Use .gitignore for file filtering
+# files:
+#   use_gitignore: true
